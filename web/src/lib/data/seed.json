@@ -16,33 +16,33 @@
       "name": "令和8年第2回定例会",
       "kind": "定例会",
       "starts_on": "2026-06-08",
-      "ends_on": "2026-06-23",
+      "ends_on": "2026-06-24",
       "status": "held",
       "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/15665.html",
       "sort_order": 2,
-      "summary": "報告・同意・議案・決議案の計14件を収録。一般質問は8人。意見書2件が原案可決されました。会期の開始・終了日は議決結果一覧の議決日から記録しています。"
+      "summary": "会期は6月8日から24日までの17日間。報告・同意・議案・決議案の計14件を収録。一般質問は8人。意見書2件が原案可決されました。最終日の採決では村木敬議員の反対討論がありました（議会だよりNo.117）。"
     },
     {
       "id": "r8-september",
       "name": "令和8年第3回定例会",
       "kind": "定例会",
       "starts_on": "2026-09-01",
-      "ends_on": "2026-09-17",
+      "ends_on": "2026-09-18",
       "status": "held",
       "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/15832.html",
       "sort_order": 3,
-      "summary": "令和7年度決算認定6件を含む20件を収録。一般質問は5人。カスタマーハラスメント防止条例が制定されました。会期の開始・終了日は議決結果一覧の議決日から記録しています。"
+      "summary": "会期は9月1日から18日までの18日間。令和7年度決算認定6件を含む20件を収録。一般質問は5人。カスタマーハラスメント防止条例が制定されました。議案3件・認定案4件は意見が分かれ、村木敬議員の反対討論がありましたが、いずれも原案どおり可決・認定されました（議会だよりNo.118）。議員別の賛否表は目視転記待ちです。"
     },
     {
       "id": "r8-december",
       "name": "令和8年第4回定例会",
       "kind": "定例会",
       "starts_on": "2026-12-03",
-      "ends_on": "2026-12-17",
+      "ends_on": "2026-12-18",
       "status": "held",
       "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/16002.html",
       "sort_order": 4,
-      "summary": "補正予算・条例改正・指定管理者の指定など24件を収録。代表質問2人・一般質問8人。会期の開始・終了日は議決結果一覧の議決日から記録しています。"
+      "summary": "会期は12月3日から18日までの16日間。補正予算・条例改正・指定管理者の指定など24件を収録。代表質問2人・一般質問8人。12月定例会分の議会だよりは未公表で、答弁要旨は転記待ちです。"
     },
     {
       "id": "r9-march",
@@ -1318,6 +1318,146 @@
       "summary": "「天理市議会の個人情報の保護に関する条例の一部改正について」は、令和8年第4回定例会の公式議決結果一覧に発議案第2号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
       "body": "「天理市議会の個人情報の保護に関する条例の一部改正について」は、令和8年第4回定例会の公式議決結果一覧に発議案第2号として掲載されています。結果は「原案可決」（令和8年12月17日議決）です。公式資料（天理市公式ウェブサイト議会ページ）に基づきます。",
       "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8hatsugi2.pdf"
+    },
+    {
+      "bill_id": "tenri-r8-april-extra-01",
+      "level": "detailed",
+      "summary": "議長・副議長交代に伴う手続きの一つで、原案承認。",
+      "body": "令和8年第1回臨時会（4月21日）で、議会議長・榎堀秀樹議員から議長職の辞職願があったため、地方自治法第108条に基づき議会の許可を求めた案件です。提出者は副議長・西崎圭介議員で、結果は原案承認でした。辞職の理由は公式議案に記載されていません。続く選挙案第1号で議長選挙が行われています。",
+      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8gg3.pdf"
+    },
+    {
+      "bill_id": "tenri-r8-april-extra-02",
+      "level": "detailed",
+      "summary": "地方自治法第103条に基づく議長選挙を実施。",
+      "body": "令和8年第1回臨時会（4月21日）で、議長辞職許可に続いて地方自治法第103条第1項に基づき議会議長の選挙が行われました。公式議決結果一覧の結果欄は「選挙」です。投票数など議員別の内訳は公式一覧に掲載されていないため、ここでは推測で書いていません。",
+      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8senkyo1.pdf"
+    },
+    {
+      "bill_id": "tenri-r8-april-extra-03",
+      "level": "detailed",
+      "summary": "副議長職の辞職許可を求め、原案承認。",
+      "body": "令和8年第1回臨時会（4月21日）で、議会副議長・西崎圭介議員から副議長職の辞職願があったため、地方自治法第108条に基づき議会の許可を求めた案件です。提出者は議長・榎堀秀樹議員で、結果は原案承認でした。辞職の理由は公式議案に記載されていません。続く選挙案第2号で副議長選挙が行われています。",
+      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8gg4.pdf"
+    },
+    {
+      "bill_id": "tenri-r8-april-extra-04",
+      "level": "detailed",
+      "summary": "地方自治法第103条に基づく副議長選挙を実施。",
+      "body": "令和8年第1回臨時会（4月21日）で、副議長辞職許可に続いて地方自治法第103条第1項に基づき議会副議長の選挙が行われました。公式議決結果一覧の結果欄は「選挙」です。投票数など議員別の内訳は公式一覧に掲載されていないため、ここでは推測で書いていません。",
+      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8senkyo2.pdf"
+    },
+    {
+      "bill_id": "tenri-r8-april-extra-05",
+      "level": "detailed",
+      "summary": "監査委員の選任への同意を求め、原案同意。",
+      "body": "令和8年第1回臨時会（4月21日）に提出された、監査委員の選任につき議会の同意を求める案件で、結果は原案同意でした。公式議決結果一覧には案件名と結果のみが掲載され、個別の議案PDFは公開されていません。そのため候補者の経歴など一覧にない事項はここに書いていません。",
+      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/15542.html"
+    },
+    {
+      "bill_id": "tenri-r8-april-extra-06",
+      "level": "detailed",
+      "summary": "常任委員会・議会運営委員会の委員選任を指名で決定。",
+      "body": "令和8年第1回臨時会（4月21日）で、天理市議会委員会条例第5条第1項に基づき常任委員会及び議会運営委員会の委員を選任する案件です。結果は「指名」でした。公式議員名簿（令和8年4月21日現在）では各議員の所属委員会が確認できます。",
+      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8hatsugi1.pdf"
+    },
+    {
+      "bill_id": "tenri-r8-april-extra-07",
+      "level": "detailed",
+      "summary": "広域消防組合議会議員を指名選出。",
+      "body": "令和8年第1回臨時会（4月21日）で、奈良県広域消防組合規約第5条第1項に基づき同組合議会議員を選出する案件です。結果は指名選出でした。公式議決結果一覧に選出された議員名の記載はないため、ここでは名前を推測で書いていません。",
+      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8gg1.pdf"
+    },
+    {
+      "bill_id": "tenri-r8-april-extra-08",
+      "level": "detailed",
+      "summary": "広域環境衛生組合議会議員を指名選出。",
+      "body": "令和8年第1回臨時会（4月21日）で、山辺・県北西部広域環境衛生組合規約第5条第1項に基づき同組合議会議員を選出する案件です。結果は指名選出でした。公式議決結果一覧に選出された議員名の記載はないため、ここでは名前を推測で書いていません。",
+      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8gg2.pdf"
+    },
+    {
+      "bill_id": "tenri-r8-april-extra-09",
+      "level": "detailed",
+      "summary": "損害賠償に関する専決処分の報告で、原案了承。",
+      "body": "令和8年第1回臨時会（4月21日）に報告された、損害賠償の専決処分に関する報告案件で、結果は原案了承でした。専決処分は議会を招集する時間的余裕がない場合に市長が先に処分し、後から議会へ報告する仕組みです。相手方など個人に関わる事項はここに転記していません。",
+      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8h2.pdf"
+    },
+    {
+      "bill_id": "tenri-r8-april-extra-10",
+      "level": "detailed",
+      "summary": "2件の専決処分（補正予算と市税条例改正）の承認を求め、原案承認。",
+      "body": "令和8年第1回臨時会（4月21日）で、地方自治法第179条に基づく専決処分2件の承認が求められ、原案承認されました。1件は企業版ふるさと天理応援寄附金2億円をふるさと応援基金に積み立てる令和7年度一般会計補正予算（第10号、3月26日専決）です。もう1件は国の地方税法等改正に伴う天理市税賦課徴収条例の改正（3月31日専決、4月1日施行）で、軽自動車税の区分見直しなどが含まれます。",
+      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8s2.pdf"
+    },
+    {
+      "bill_id": "tenri-r8-april-extra-11",
+      "level": "detailed",
+      "summary": "一般会計に651万2千円を追加する補正予算で、原案可決。",
+      "body": "令和8年第1回臨時会（4月21日）で可決された一般会計補正予算（第1号）です。歳入歳出にそれぞれ651万2千円を追加し、総額は303億8,651万2千円となりました。財源は繰越金で、歳出は民生費の社会福祉費に充てられています。",
+      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g27.pdf"
+    },
+    {
+      "bill_id": "tenri-r8-april-extra-12",
+      "level": "detailed",
+      "summary": "不利益処分の公示通知の方法を改める条例改正で、原案可決。",
+      "body": "令和8年第1回臨時会（4月21日）で可決された行政手続条例の改正です。不利益処分の名宛人が所在不明などの場合に行う公示による通知について、規則で定める方法で閲覧できる状態に置く方法などを定め、措置開始から2週間で到達したとみなす扱いを明記しました。施行日は令和8年5月21日で、施行日以後の通知から適用されます。",
+      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g28.pdf"
+    },
+    {
+      "bill_id": "tenri-r8-june-01",
+      "level": "detailed",
+      "summary": "令和7年度の繰越明許費の繰越計算書の報告で、原案了承。",
+      "body": "令和8年第2回定例会（6月8日）に報告された、令和7年度予算のうち翌年度へ繰り越した事業の計算書です。一般会計の繰越額は合計5億9,245万1千円で、地域通貨活用推進事業や小・中学校施設整備事業などが含まれます。土地区画整理事業特別会計では山の辺土地区画整理事業1,554万4千円が繰り越されています。結果は原案了承でした。",
+      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8h3.pdf"
+    },
+    {
+      "bill_id": "tenri-r8-june-02",
+      "level": "detailed",
+      "summary": "下水道事業会計の建設改良費繰越の報告で、原案了承。",
+      "body": "令和8年第2回定例会（6月8日）に報告された、地方公営企業法第26条第1項に基づく下水道事業会計の予算繰越計算書です。管渠整備工事等の建設改良費1億2,302万9,500円を翌年度へ繰り越すもので、理由は関係機関との調整に不測の日数を要したためとされています。結果は原案了承でした。",
+      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8h4.pdf"
+    },
+    {
+      "bill_id": "tenri-r8-june-03",
+      "level": "detailed",
+      "summary": "公平委員会委員の選任への同意を求め、原案同意。",
+      "body": "令和8年第2回定例会（6月23日議決）で、公平委員会の委員の選任につき議会の同意を求める案件で、結果は原案同意でした。公式議決結果一覧には案件名と結果のみが掲載され、個別の議案PDFは公開されていません。そのため候補者の経歴など一覧にない事項はここに書いていません。",
+      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/15665.html"
+    },
+    {
+      "bill_id": "tenri-r8-june-04",
+      "level": "detailed",
+      "summary": "農業委員会委員の任命への同意を求め、原案同意。",
+      "body": "令和8年第2回定例会（6月23日議決）で、農業委員会の委員の任命につき議会の同意を求める案件で、結果は原案同意でした。公式議決結果一覧には案件名と結果のみが掲載され、個別の議案PDFは公開されていません。そのため候補者の経歴など一覧にない事項はここに書いていません。",
+      "source_url": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/archives/singikekka_ichiran/reiwa8/15665.html"
+    },
+    {
+      "bill_id": "tenri-r8-june-05",
+      "level": "detailed",
+      "summary": "一般会計に8,085万円を追加する補正予算で、原案可決。",
+      "body": "令和8年第2回定例会（6月23日）で可決された一般会計補正予算（第2号）です。歳入歳出にそれぞれ8,085万円を追加し、総額は304億6,736万2千円となりました。歳出の主な内訳は民生費4,167万9千円、総務費2,219万7千円、消防費1,000万円、教育費697万4千円です。財源には繰越金、国庫支出金、寄附金などが充てられています。",
+      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g29.pdf"
+    },
+    {
+      "bill_id": "tenri-r8-june-06",
+      "level": "detailed",
+      "summary": "法改正に伴う引用条文の番号を改める条例改正で、原案可決。",
+      "body": "令和8年第2回定例会（6月23日）で可決された条例改正です。監査委員に関する条例と下水道事業の設置等に関する条例について、地方自治法の条文番号の引用を「第243条の2の8」から「第243条の2の9」へ改める内容です。施行日は令和8年9月24日です。",
+      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g30.pdf"
+    },
+    {
+      "bill_id": "tenri-r8-june-07",
+      "level": "detailed",
+      "summary": "山の辺小学校校舎1棟の解体工事契約（約2億1,196万円）を原案可決。",
+      "body": "令和8年第2回定例会（6月23日）で可決された契約案件です。天理市立山の辺小学校校舎1棟の解体工事について、一般競争入札により契約金額2億1,196万2,300円で大勝建設株式会社と請負契約を結ぶもので、支出科目は一般会計の教育費・小学校費です。",
+      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g31.pdf"
+    },
+    {
+      "bill_id": "tenri-r8-june-08",
+      "level": "detailed",
+      "summary": "柳本小学校校舎4棟の解体工事契約（約1億8,418万円）を原案可決。",
+      "body": "令和8年第2回定例会（6月23日）で可決された契約案件です。天理市立柳本小学校校舎6・12・19・20棟の解体工事について、一般競争入札により契約金額1億8,418万700円で株式会社米杉建設と請負契約を結ぶもので、支出科目は一般会計の教育費・小学校費です。",
+      "source_url": "https://www.city.tenri.nara.jp/material/files/group/43/R8g32.pdf"
     }
   ],
   "general_questions": [
